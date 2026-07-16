@@ -1,0 +1,36 @@
+# Site navigation — edit links here, components render them via SmartLink.
+#
+# `link` accepts:
+#   /path          — a page route (client-side navigation, e.g. /contact)
+#   /#section      — a section on the home page (works from any page)
+#   #section       — a section on the current page
+#   tel: mailto: https://  — external links
+main:
+  - label: Home
+    link: /
+  - label: Services
+    link: /#services
+  - label: Our Approach
+    link: /#approach
+  - label: Experience
+    link: /#experience
+  - label: FAQ
+    link: /#faq
+  - label: Contact
+    link: /contact
+
+# The phone button in the nav bar (desktop and mobile menu).
+cta:
+  label: 072 000 0000
+  link: tel:+27720000000
+
+# The "Company" column in the footer.
+footer:
+  - label: Our Approach
+    link: /#approach
+  - label: Research & Outcomes
+    link: /portfolio
+  - label: Contact Me
+    link: /contact
+  - label: Privacy Policy
+    link: /privacy

@@ -20,7 +20,7 @@ export const siteText = {
     newsletterSubmit: "Subscribe",
   },
   hero: {
-    image: "/images/hero/hero-neha-jivan.png",
+    image: "/images/hero/hero-neha-jivan_new.png",
     imageAlt:
       "Neha Jivan, paediatric occupational therapist, working with a child in a warm, play-based therapy space.",
     heading: "Little Hands, Big Futures",
@@ -202,7 +202,7 @@ export const siteText = {
     label: "Step",
     cta: "Start the Journey",
     ctaHref: "#contact",
-    image: "/images/sections/section-neha-jivan.png",
+    image: "/images/team/Neha-Jivan.png",
     imageAlt: "A warm paediatric occupational therapy space for playful developmental work.",
     items: [
       {
@@ -289,8 +289,7 @@ export const siteText = {
     heading: "Visit the Studio",
     cta: "Get Directions",
     address: "Lorem ipsum street, Durban, KwaZulu-Natal",
-    mapImage:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuBJw9jC5Ha6cl0wIvIbSCRqhVoPhkPVMNEdTSOY3fV_0od5EXuvfNM1X4m8jVo8IXih7cAl9DuVbvx9mKgk9Souvnq5KsFqbL11twJzdS93G6hYr91zChk3Kv-mAznopvCnKEtWAC7YM3ub7XWnfc011EUqLwP66GSCUFDBJhZ3dToM42BZQJmIwWZf0NW0EFS2MwqUrK7cmzWNt6VIxIkSUJFo7IlZioEoWMpLKVVSRqjPHZQo_jZGKA",
+    mapImage: "/images/sections/map-placeholder.png",
     mapImageAlt:
       "A stylized minimalist map of the therapy district rendered in neutral tones and soft teals.",
   },

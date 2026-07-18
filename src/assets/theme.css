@@ -56,6 +56,34 @@
     );
   }
 
+  /* Neutral variant: 1px darker-grey gradient edge for grey card backgrounds. */
+  .glass-edge-grey {
+    position: relative;
+    border: none;
+  }
+
+  .glass-edge-grey::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(
+      135deg,
+      rgba(48, 49, 46, 0.6) 0%,
+      rgba(115, 121, 111, 0.4) 30%,
+      rgba(67, 72, 64, 0.25) 55%,
+      rgba(48, 49, 46, 0.45) 80%,
+      rgba(115, 121, 111, 0.55) 100%
+    );
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+    z-index: 10;
+  }
+
   .shadow-soft {
     box-shadow: 0 10px 30px -10px rgba(142, 145, 129, 0.15);
   }

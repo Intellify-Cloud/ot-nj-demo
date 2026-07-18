@@ -108,7 +108,7 @@ const previousRoles = roles.slice(1);
         <article
           v-for="role in previousRoles"
           :key="role.title + role.period"
-          class="glass-edge-dark flex flex-col rounded-3xl bg-surface-container-low p-5 shadow-soft sm:p-6"
+          class="glass-edge-grey flex flex-col rounded-3xl bg-surface-container-high p-5 shadow-soft sm:p-6"
         >
           <div class="flex items-center gap-3">
             <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary text-on-primary">
@@ -141,25 +141,24 @@ const previousRoles = roles.slice(1);
           </div>
         </article>
 
-        <!-- Education — compact, 20% -->
-        <div class="glass-edge-dark flex flex-col rounded-3xl bg-surface-container-low p-5 shadow-soft sm:p-6">
-          <h3 class="mb-5 font-headline-md text-headline-md text-primary">
-            {{ siteText.experience.educationHeading }}
-          </h3>
-
-          <div class="flex flex-1 flex-col gap-4">
-            <article
-              v-for="item in education"
-              :key="item.institution"
-              class="glass-edge-dark rounded-lg bg-surface p-4"
-            >
-              <p class="font-label-md text-label-md uppercase text-secondary">{{ item.period }}</p>
-              <h4 class="mt-2 font-body-md text-body-md font-bold text-primary">{{ item.institution }}</h4>
-              <p class="mt-1 font-body-sm text-body-sm font-semibold text-on-surface">
-                {{ item.qualification }}
-              </p>
-            </article>
-          </div>
+        <!-- Education — two standalone cards stacked in a 20% column -->
+        <div class="flex flex-col gap-gutter">
+          <article
+            v-for="item in education"
+            :key="item.institution"
+            class="glass-edge-grey flex flex-1 flex-col rounded-3xl bg-surface-container-high p-5 shadow-soft"
+          >
+            <p class="font-label-md text-label-md uppercase text-secondary">
+              {{ siteText.experience.educationHeading }}
+            </p>
+            <p class="mt-4 font-label-md text-label-md uppercase text-on-surface-variant">
+              {{ item.period }}
+            </p>
+            <h4 class="mt-2 font-body-md text-body-md font-bold text-primary">{{ item.institution }}</h4>
+            <p class="mt-1 font-body-sm text-body-sm font-semibold text-on-surface">
+              {{ item.qualification }}
+            </p>
+          </article>
         </div>
       </div>
     </div>

@@ -43,7 +43,7 @@ const steps = siteText.steps;
             <article
               v-for="step in steps.items"
               :key="step.number"
-              class="glass-edge-dark group relative overflow-hidden rounded-lg bg-surface p-5 shadow-soft transition-transform hover:-translate-y-1 sm:p-6"
+              class="glass-edge-grey group relative overflow-hidden rounded-lg bg-surface-container-high p-5 shadow-soft transition-transform hover:-translate-y-1 sm:p-6"
             >
               <div class="grid gap-5 sm:grid-cols-[auto_1fr] sm:items-start">
                 <div class="flex items-center gap-3 sm:block">
